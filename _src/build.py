@@ -238,10 +238,14 @@ def prefix(rel):
 # Hukuki sayfalar (2026-11-25): metinler _src/legal/<tür>_<dil>.md, sayfalar `legal()` ile üretilir.
 # 2026-11-29: hesap silme sayfası (Google Play "hesap silme adresi"); hukuki metinler gibi yalnız TR/EN.
 LEGAL = {'terms': {'tr': 'kosullar/', 'en': 'en/terms/'}, 'privacy': {'tr': 'gizlilik/', 'en': 'en/privacy/'},
-         'delete': {'tr': 'hesap-sil/', 'en': 'en/delete-account/'}}
-LEGAL_SRC = {'terms': 'kosullar', 'privacy': 'gizlilik', 'delete': 'hesap_sil'}
+         'delete': {'tr': 'hesap-sil/', 'en': 'en/delete-account/'},
+         'child': {'tr': 'cocuk-guvenligi/', 'en': 'en/child-safety/'}}
+LEGAL_SRC = {'terms': 'kosullar', 'privacy': 'gizlilik', 'delete': 'hesap_sil', 'child': 'cocuk_guvenligi'}
 LEGAL_DESC = {'delete': {'tr': 'Sence hesabını silme: uygulamada Ayarlar → Hesap → Hesabı sil. Silinen ve saklanan veriler, süreler.',
-                         'en': 'Delete your Sence account: Settings → Account → Delete account in the app. What is deleted, what is kept and for how long.'}}
+                         'en': 'Delete your Sence account: Settings → Account → Delete account in the app. What is deleted, what is kept and for how long.'},
+              # 2026-11-29: Google Play "Çocuk Güvenliği Standartları" beyanı için yayımlanmış CSAE standartları (TR/EN)
+              'child': {'tr': 'Sence çocuk güvenliği standartları: çocuk istismarına sıfır tolerans, önleme, bildirim ve iletişim.',
+                        'en': 'Sence child safety standards: zero tolerance for child sexual abuse and exploitation, prevention, reporting and contact.'}}
 # Alt bilgideki "Hesap silme" bağlantısının adı (16 dil; sayfa TR/EN, diğerleri İngilizcesine gider)
 DELETE_LABEL = {'tr': 'Hesap silme', 'en': 'Delete account', 'de': 'Konto löschen', 'fr': 'Supprimer le compte',
                 'it': 'Elimina account', 'nl': 'Account verwijderen', 'pl': 'Usuń konto', 'es': 'Eliminar cuenta',
@@ -592,7 +596,7 @@ def legal(l, kind):
 
 def sitemap():
     rows = []
-    for kind in ('home', 'support', 'terms', 'privacy', 'delete'):
+    for kind in ('home', 'support', 'terms', 'privacy', 'delete', 'child'):
         alts = ''.join(f'\n    <xhtml:link rel="alternate" hreflang="{x}" href="{BASE + slug(x, kind)}" />' for x in page_langs(kind))
         alts += f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{BASE + slug("en", kind)}" />'
         for l in page_langs(kind):
@@ -623,7 +627,7 @@ def llms():
 - [Sence (English)]({BASE}en/)
 - [Sence (Türkçe)]({BASE})
 - [Support]({BASE}{en["support_slug"]}) · [Destek]({BASE}{tr["support_slug"]})
-- [Terms of Use]({BASE}{LEGAL["terms"]["en"]}) · [Privacy Policy]({BASE}{LEGAL["privacy"]["en"]}) · [Delete your account]({BASE}{LEGAL["delete"]["en"]})
+- [Terms of Use]({BASE}{LEGAL["terms"]["en"]}) · [Privacy Policy]({BASE}{LEGAL["privacy"]["en"]}) · [Delete your account]({BASE}{LEGAL["delete"]["en"]}) · [Child safety standards]({BASE}{LEGAL["child"]["en"]})
 
 ## FAQ
 
@@ -646,6 +650,7 @@ if __name__ == '__main__':
             legal(l, 'terms')
             legal(l, 'privacy')
             legal(l, 'delete')
+            legal(l, 'child')
     sitemap()
     llms()
     print('tamam:', ', '.join(PATH[l] or '/' for l in LANGS), '+ destek, koşullar, gizlilik, sitemap.xml, llms.txt')
