@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Sence sitesi üretici. Depo kökünden çalıştır:  python3 _src/build.py
 
-Üretir: index.html (TR), en/index.html, destek/index.html, en/support/index.html, sitemap.xml, llms.txt.
+Üretir: index.html (TR), en/index.html, destek/index.html, en/support/index.html, koşullar, gizlilik, hesap silme (TR/EN), sitemap.xml, llms.txt.
 Üretilen HTML dosyaları elle düzenlenmez; metinler _src/i18n/<dil>.json, yapı bu dosyada.
 s/ klasörüne (paylaşılan soru sayfası) DOKUNMAZ; o elle yönetilir.
 """
@@ -236,8 +236,17 @@ def prefix(rel):
 
 
 # Hukuki sayfalar (2026-11-25): metinler _src/legal/<tür>_<dil>.md, sayfalar `legal()` ile üretilir.
-LEGAL = {'terms': {'tr': 'kosullar/', 'en': 'en/terms/'}, 'privacy': {'tr': 'gizlilik/', 'en': 'en/privacy/'}}
-LEGAL_SRC = {'terms': 'kosullar', 'privacy': 'gizlilik'}
+# 2026-11-29: hesap silme sayfası (Google Play "hesap silme adresi"); hukuki metinler gibi yalnız TR/EN.
+LEGAL = {'terms': {'tr': 'kosullar/', 'en': 'en/terms/'}, 'privacy': {'tr': 'gizlilik/', 'en': 'en/privacy/'},
+         'delete': {'tr': 'hesap-sil/', 'en': 'en/delete-account/'}}
+LEGAL_SRC = {'terms': 'kosullar', 'privacy': 'gizlilik', 'delete': 'hesap_sil'}
+LEGAL_DESC = {'delete': {'tr': 'Sence hesabını silme: uygulamada Ayarlar → Hesap → Hesabı sil. Silinen ve saklanan veriler, süreler.',
+                         'en': 'Delete your Sence account: Settings → Account → Delete account in the app. What is deleted, what is kept and for how long.'}}
+# Alt bilgideki "Hesap silme" bağlantısının adı (16 dil; sayfa TR/EN, diğerleri İngilizcesine gider)
+DELETE_LABEL = {'tr': 'Hesap silme', 'en': 'Delete account', 'de': 'Konto löschen', 'fr': 'Supprimer le compte',
+                'it': 'Elimina account', 'nl': 'Account verwijderen', 'pl': 'Usuń konto', 'es': 'Eliminar cuenta',
+                'pt': 'Excluir conta', 'ru': 'Удалить аккаунт', 'ar': 'حذف الحساب', 'ja': 'アカウント削除',
+                'ko': '계정 삭제', 'zh-Hans': '删除账户', 'hi': 'खाता हटाएँ', 'id': 'Hapus akun'}
 
 
 def slug(x, page):
@@ -249,7 +258,7 @@ def slug(x, page):
 
 
 def page_langs(page):
-    return LEGAL_LANGS if page in ('terms', 'privacy') else LANGS
+    return LEGAL_LANGS if page in LEGAL else LANGS
 
 
 FLAG_EXT = {'es': 'png'}                  # bayraklar ana siteyle aynı (anbertech.github.io/assets/img/flags)
@@ -306,7 +315,7 @@ def page(l, rel, title, desc, body, ld, page_kind, og_title=None, og_desc=None):
     smart = f'\n<meta name="apple-itunes-app" content="app-id={APP_ID}">' if APP_ID else ''
     crowd = f'\n<script src="{p}assets/kalabalik.js?v={VER}" defer></script>' if page_kind == 'home' else ''
     sup = p + t['support_slug']
-    terms, priv = p + slug(l, 'terms'), p + slug(l, 'privacy')
+    terms, priv, dele = p + slug(l, 'terms'), p + slug(l, 'privacy'), p + slug(l, 'delete')
     return f'''<!doctype html>
 <!-- Üretilen dosya: _src/build.py ile oluşturulur, elle düzenleme. -->
 <html lang="{l}" dir="{t["dir"]}" data-theme="light" data-page="{page_kind}">
@@ -356,7 +365,7 @@ def page(l, rel, title, desc, body, ld, page_kind, og_title=None, og_desc=None):
 <footer class="foot"><div class="wrap glass fwrap">
 <div class="fmain">
 <div class="fbrand">{logo(t, p + PATH[l], "brand big")}<p>{e(t["footer_about"])}</p><p class="motto">{e(t["footer_motto"])}</p></div>
-<nav class="flinks"><a href="{sup}">{e(t["nav_support"])}</a><a href="{terms}">{e(t["legal_terms"])}</a><a href="{priv}">{e(t["legal_privacy"])}</a><a href="{HOME}">{e(t["footer_more"])}</a><a href="mailto:{EMAIL}">{EMAIL}</a></nav>
+<nav class="flinks"><a href="{sup}">{e(t["nav_support"])}</a><a href="{terms}">{e(t["legal_terms"])}</a><a href="{priv}">{e(t["legal_privacy"])}</a><a href="{dele}">{e(DELETE_LABEL[l])}</a><a href="{HOME}">{e(t["footer_more"])}</a><a href="mailto:{EMAIL}">{EMAIL}</a></nav>
 </div>
 <div class="fbase"><p>{e(t["rights"])}</p></div>
 </div></footer>
@@ -514,7 +523,7 @@ def support(l):
 <h2>{e(t["support_h2"])}</h2>
 <div class="faq">{faq}</div>
 <p class="legal">{e(t["support_legal"])}</p>
-<p class="legal"><a href="{prefix(rel)}{slug(l, "terms")}">{e(t["legal_terms"])}</a><a href="{prefix(rel)}{slug(l, "privacy")}">{e(t["legal_privacy"])}</a></p>
+<p class="legal"><a href="{prefix(rel)}{slug(l, "terms")}">{e(t["legal_terms"])}</a><a href="{prefix(rel)}{slug(l, "privacy")}">{e(t["legal_privacy"])}</a><a href="{prefix(rel)}{slug(l, "delete")}">{e(DELETE_LABEL[l])}</a></p>
 <p><a class="back" href="{prefix(rel)}{PATH[l]}">{e(t["back_home"])}</a></p>
 </div></section>'''
     ld = {"@context": "https://schema.org", "@graph": [org_ld(), {"@type": "FAQPage", "inLanguage": l, "mainEntity": [
@@ -578,12 +587,12 @@ def legal(l, kind):
 <p><a class="back" href="{prefix(rel)}{PATH[l]}">{e(t["back_home"])}</a></p>
 </div></section>'''
     ld = {"@context": "https://schema.org", "@graph": [org_ld(), {"@type": "WebPage", "name": title, "inLanguage": l, "url": BASE + rel}]}
-    write(rel + 'index.html', page(l, rel, f'{title} · Sence', t[f'legal_{kind}_desc'], body, ld, kind))
+    write(rel + 'index.html', page(l, rel, f'{title} · Sence', LEGAL_DESC[kind][l] if kind in LEGAL_DESC else t[f'legal_{kind}_desc'], body, ld, kind))
 
 
 def sitemap():
     rows = []
-    for kind in ('home', 'support', 'terms', 'privacy'):
+    for kind in ('home', 'support', 'terms', 'privacy', 'delete'):
         alts = ''.join(f'\n    <xhtml:link rel="alternate" hreflang="{x}" href="{BASE + slug(x, kind)}" />' for x in page_langs(kind))
         alts += f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{BASE + slug("en", kind)}" />'
         for l in page_langs(kind):
@@ -614,7 +623,7 @@ def llms():
 - [Sence (English)]({BASE}en/)
 - [Sence (Türkçe)]({BASE})
 - [Support]({BASE}{en["support_slug"]}) · [Destek]({BASE}{tr["support_slug"]})
-- [Terms of Use]({BASE}{LEGAL["terms"]["en"]}) · [Privacy Policy]({BASE}{LEGAL["privacy"]["en"]})
+- [Terms of Use]({BASE}{LEGAL["terms"]["en"]}) · [Privacy Policy]({BASE}{LEGAL["privacy"]["en"]}) · [Delete your account]({BASE}{LEGAL["delete"]["en"]})
 
 ## FAQ
 
@@ -636,6 +645,7 @@ if __name__ == '__main__':
         if l in LEGAL_LANGS:
             legal(l, 'terms')
             legal(l, 'privacy')
+            legal(l, 'delete')
     sitemap()
     llms()
     print('tamam:', ', '.join(PATH[l] or '/' for l in LANGS), '+ destek, koşullar, gizlilik, sitemap.xml, llms.txt')
