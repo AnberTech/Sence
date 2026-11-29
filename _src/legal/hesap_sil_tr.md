@@ -40,4 +40,8 @@ Silme, kullandığımız hizmet sağlayıcıların (Google Firebase / Google Clo
 | Takma adın | Taklidi önlemek için 30 gün kimseye verilmez; sonra serbest kalır |
 | Başkalarına önceden gitmiş bildirimler ve kendi cihazlarına kaydettikleri kopyalar | Bizim kontrolümüzde değildir |
 
+## Hesabını silmeden verilerinin bir kısmını sildir
+
+Sorularını, yorumlarını ve Resence'lerini silebilir, takibi bırakabilir, engelleri kaldırabilir ve isteğe bağlı bilgilerini (cinsiyet, burç, ilgi alanları) Sence uygulamasında dilediğin zaman değiştirebilir ya da boşaltabilirsin. Hesabınla ilişkili başka bir verinin silinmesini istersen uygulamada **Ayarlar → Hakkında → Destek** yolundan ya da doğrudan **destek.anbertech@gmail.com** adresine Sence takma adınla ve neyin silinmesini istediğinle birlikte yaz. Hesabın sana ait olduğunu doğrulamak için senden bir doğrulama isteyebiliriz; talebini en geç 30 gün içinde sonuçlandırırız. 5651 sayılı Kanun gereği tutulan işlem kayıtları yasal süre boyunca (1–2 yıl) saklanır, sonra silinir.
+
 Verilerinin nasıl işlendiği hakkında ayrıntı için [Gizlilik Politikası](https://anbertech.github.io/Sence/gizlilik/)'nı inceleyebilirsin. Sorun olursa: **destek.anbertech@gmail.com**

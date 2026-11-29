@@ -40,4 +40,8 @@ Deletion is completed in our service providers' systems and backups (Google Fire
 | Your username | Not given to anyone else for 30 days to prevent impersonation, then released |
 | Notifications already delivered to others and copies they saved on their own devices | Outside our control |
 
+## Delete some of your data without deleting your account
+
+You can delete your own questions, comments and Resences, unfollow people, remove blocks and change or clear your optional info (gender, star sign, interests) anytime in the Sence app. To ask us to delete any other data linked to your account, email **destek.anbertech@gmail.com** (also reachable from the app's **Settings → About → Support**) with your Sence username and what you want deleted. We may ask you to verify that the account is yours, and we complete requests within 30 days. Activity logs required by Turkish Law No. 5651 are kept for the legal period (1–2 years) and then deleted.
+
 For details on how your data is processed, see our [Privacy Policy](https://anbertech.github.io/Sence/en/privacy/). Questions: **destek.anbertech@gmail.com**
