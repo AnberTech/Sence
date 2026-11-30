@@ -27,6 +27,8 @@
     "Bez haseł"
   ],
   "store_soon": "Wkrótce w App Store",
+  "store_soon_as": ["Wkrótce w", "App Store"],
+  "store_soon_gp": ["Wkrótce w", "Google Play"],
   "store_soon_small": "Już wkrótce",
   "see_how": "Jak to działa?",
   "demo_note": "Przykładowe pytanie · liczby są poglądowe",

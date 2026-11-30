@@ -27,6 +27,8 @@
     "无需密码"
   ],
   "store_soon": "即将登陆 App Store",
+  "store_soon_as": ["即将登陆", "App Store"],
+  "store_soon_gp": ["即将登陆", "Google Play"],
   "store_soon_small": "即将上线",
   "see_how": "怎么用？",
   "demo_note": "示例问题 · 数据仅供演示",

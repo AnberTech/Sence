@@ -27,6 +27,8 @@
     "Sans mot de passe"
   ],
   "store_soon": "Bientôt sur l'App Store",
+  "store_soon_as": ["Bientôt dans", "l'App Store"],
+  "store_soon_gp": ["Bientôt sur", "Google Play"],
   "store_soon_small": "Bientôt",
   "see_how": "Comment ça marche ?",
   "demo_note": "Question d'exemple · chiffres indicatifs",

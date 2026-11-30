@@ -27,6 +27,8 @@
     "No passwords"
   ],
   "store_soon": "Coming soon to the App Store",
+  "store_soon_as": ["Coming soon to the", "App Store"],
+  "store_soon_gp": ["Coming soon to", "Google Play"],
   "store_soon_small": "Coming soon",
   "see_how": "How does it work?",
   "demo_note": "Sample question · numbers are illustrative",

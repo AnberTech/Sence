@@ -27,6 +27,8 @@
     "بلا كلمة مرور"
   ],
   "store_soon": "قريبًا على App Store",
+  "store_soon_as": ["قريبًا على", "App Store"],
+  "store_soon_gp": ["قريبًا على", "Google Play"],
   "store_soon_small": "قريبًا",
   "see_how": "كيف يعمل؟",
   "demo_note": "سؤال تجريبي · الأرقام توضيحية",

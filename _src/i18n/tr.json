@@ -26,7 +26,9 @@
     "Oylar gizli",
     "Şifresiz"
   ],
-  "store_soon": "App Store'da yakında",
+  "store_soon": "Yakında App Store'da",
+  "store_soon_as": ["Yakında", "App Store'da"],
+  "store_soon_gp": ["Yakında", "Google Play'de"],
   "store_soon_small": "Çok yakında",
   "see_how": "Nasıl çalışır?",
   "demo_note": "Örnek soru · sayılar temsili",

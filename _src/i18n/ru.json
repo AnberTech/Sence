@@ -27,6 +27,8 @@
     "Без пароля"
   ],
   "store_soon": "Скоро в App Store",
+  "store_soon_as": ["Скоро в", "App Store"],
+  "store_soon_gp": ["Скоро в", "Google Play"],
   "store_soon_small": "Скоро",
   "see_how": "Как это работает?",
   "demo_note": "Пример вопроса · цифры условные",

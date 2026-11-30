@@ -27,6 +27,8 @@
     "Sin contraseñas"
   ],
   "store_soon": "Próximamente en App Store",
+  "store_soon_as": ["Próximamente en", "App Store"],
+  "store_soon_gp": ["Próximamente en", "Google Play"],
   "store_soon_small": "Próximamente",
   "see_how": "¿Cómo funciona?",
   "demo_note": "Pregunta de ejemplo · cifras ilustrativas",

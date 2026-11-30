@@ -26,7 +26,9 @@
     "Voti privati",
     "Senza password"
   ],
-  "store_soon": "In arrivo sull'App Store",
+  "store_soon": "Presto su App Store",
+  "store_soon_as": ["Presto su", "App Store"],
+  "store_soon_gp": ["Presto su", "Google Play"],
   "store_soon_small": "In arrivo",
   "see_how": "Come funziona?",
   "demo_note": "Domanda di esempio · i numeri sono indicativi",

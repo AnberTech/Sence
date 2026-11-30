@@ -27,6 +27,8 @@
     "パスワード不要"
   ],
   "store_soon": "App Storeで近日公開",
+  "store_soon_as": ["App Storeで", "近日公開"],
+  "store_soon_gp": ["Google Playで", "近日公開"],
   "store_soon_small": "近日公開",
   "see_how": "どうやって使うの？",
   "demo_note": "質問のサンプル · 数字はイメージです",

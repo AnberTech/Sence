@@ -27,6 +27,8 @@
     "Tanpa kata sandi"
   ],
   "store_soon": "Segera hadir di App Store",
+  "store_soon_as": ["Segera hadir di", "App Store"],
+  "store_soon_gp": ["Segera hadir di", "Google Play"],
   "store_soon_small": "Segera hadir",
   "see_how": "Bagaimana cara kerjanya?",
   "demo_note": "Contoh pertanyaan · angka hanya ilustrasi",

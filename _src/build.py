@@ -300,15 +300,17 @@ PLAY_ICON = ('<svg class="gp" viewBox="0 0 24 26" aria-hidden="true"><path fill=
 
 
 def store_button(t, cls=''):
-    """App Store ve Google Play. Adres yoksa "Çok yakında" rozeti (bağlantısız)."""
+    """App Store ve Google Play. Adres yoksa "Yakında App Store'da" / "Yakında Google Play'de" rozeti (bağlantısız;
+    2026-11-30: i18n store_soon_as / store_soon_gp = [küçük satır, büyük satır])."""
     out = []
-    for name, href, icon, small, key in (('App Store', APP_STORE, APPLE, 'Download on the', 'appstore'),
-                                          ('Google Play', PLAY, PLAY_ICON, 'Get it on', 'googleplay')):
+    for name, href, icon, small, key, soon in (('App Store', APP_STORE, APPLE, 'Download on the', 'appstore', 'store_soon_as'),
+                                                ('Google Play', PLAY, PLAY_ICON, 'Get it on', 'googleplay', 'store_soon_gp')):
         if href:
             out.append(f'<a class="store {cls}" href="{href}" target="_blank" rel="noopener" data-goatcounter-click="sence/{t["lang"]}/{key}">'
                        f'{icon}<span><small>{small}</small>{name}</span></a>')
         else:
-            out.append(f'<span class="store soon {cls}" role="note">{icon}<span><small>{e(t["store_soon_small"])}</small>{name}</span></span>')
+            ust, alt = t[soon]
+            out.append(f'<span class="store soon {cls}" role="note">{icon}<span><small>{e(ust)}</small>{e(alt)}</span></span>')
     return ''.join(out)
 
 
