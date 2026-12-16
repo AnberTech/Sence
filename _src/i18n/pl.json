@@ -6,9 +6,9 @@
   "code": "PL",
   "name": "Polski",
   "title": "Sence: Dylemat? My wybieramy · Ankiety: pytaj, ludzie głosują",
-  "meta_desc": "W Sence pytasz pod nickiem, a tłum głosuje. To czy tamto, tak czy nie, ile punktów? Zobacz opinie w kilka sekund. Wkrótce w App Store i Google Play.",
+  "meta_desc": "W Sence pytasz pod nickiem, a tłum głosuje. To czy tamto, tak czy nie, ile punktów? Zobacz opinie w kilka sekund. Już w App Store.",
   "og_title": "Sence: Dylemat? My wybieramy",
-  "og_desc": "Nie możesz się zdecydować? Zapytaj, tłum zagłosuje. Tylko nick, głosy pozostają prywatne. Wkrótce w App Store i Google Play.",
+  "og_desc": "Nie możesz się zdecydować? Zapytaj, tłum zagłosuje. Tylko nick, głosy pozostają prywatne. Już w App Store.",
   "skip": "Przejdź do treści",
   "nav_how": "Jak to działa",
   "nav_faq": "FAQ",
@@ -16,7 +16,7 @@
   "aria_theme": "Jasny / ciemny motyw",
   "aria_lang": "Język / Language",
   "aria_home": "Strona główna Sence",
-  "pill": "iPhone, iPad i Android · Już wkrótce",
+  "pill": "iPhone, iPad i Android",
   "h1_a": "Dylemat?",
   "h1_b": "My wybieramy",
   "lead": "Zapytaj o wszystko, z czym masz dylemat, a tłum zagłosuje jednym przesunięciem. To czy tamto, tak czy nie, ile punktów? Sprawdź w kilka sekund, co myślą inni.",
@@ -186,7 +186,7 @@
     },
     {
       "q": "Na jakich urządzeniach działa?",
-      "a": "Sence pojawi się już wkrótce w App Store na iPhone i iPad (iOS 17.6 lub nowszy) oraz w Google Play na Android."
+      "a": "Sence jest dostępne w App Store na iPhone i iPad (iOS 17.6 lub nowszy). Już wkrótce pojawi się też w Google Play na Android."
     },
     {
       "q": "Jakie języki są obsługiwane?",
@@ -194,7 +194,7 @@
     }
   ],
   "cta_h2": "Nie możesz się zdecydować? Niech tłum zagłosuje.",
-  "cta_p": "Sence pojawi się w App Store i Google Play już wkrótce. W dniu premiery pobierzesz aplikację prosto z tej strony.",
+  "cta_p": "Sence jest już w App Store. Wkrótce także w Google Play.",
   "footer_about": "Sence to aplikacja stworzona przez AnberTech.",
   "footer_motto": "Proste aplikacje. Jasne zadania.",
   "footer_more": "Więcej naszych aplikacji",

@@ -6,9 +6,9 @@
   "code": "JA",
   "name": "日本語",
   "title": "Sence: 迷ったら、みんなにおまかせ · アンケートで質問、投票で意見を集めよう",
-  "meta_desc": "Senceは、ニックネームで質問してみんなに投票してもらうアプリ。どっちがいい？賛成？反対？何点？写真やテキストで質問すれば、みんなの意見が数秒でわかる。App StoreとGoogle Playで近日公開。",
+  "meta_desc": "Senceは、ニックネームで質問してみんなに投票してもらうアプリ。どっちがいい？賛成？反対？何点？写真やテキストで質問すれば、みんなの意見が数秒でわかる。App Storeで公開中。",
   "og_title": "Sence: 迷ったら、みんなにおまかせ",
-  "og_desc": "迷ってる？質問して、みんなに投票してもらおう。ニックネームだけで使えて、投票先は秘密。App StoreとGoogle Playで近日公開。",
+  "og_desc": "迷ってる？質問して、みんなに投票してもらおう。ニックネームだけで使えて、投票先は秘密。App Storeで公開中。",
   "skip": "本文へスキップ",
   "nav_how": "使い方",
   "nav_faq": "よくある質問",
@@ -16,7 +16,7 @@
   "aria_theme": "ライト / ダークテーマ",
   "aria_lang": "言語 / Language",
   "aria_home": "Senceのホーム",
-  "pill": "iPhone、iPad、Android · 近日公開",
+  "pill": "iPhone、iPad、Android",
   "h1_a": "迷ったら、",
   "h1_b": "みんなにおまかせ",
   "lead": "迷っていることを何でも質問しよう。みんながスワイプひとつで投票してくれる。こっち？それともあっち？はい？いいえ？何点？みんなの意見が数秒でわかる。",
@@ -186,7 +186,7 @@
     },
     {
       "q": "どの端末で使える？",
-      "a": "Senceは、iPhoneとiPad向けにApp Storeで（iOS 17.6以降）、Android向けにGoogle Playでまもなく公開予定。"
+      "a": "Senceは、iPhoneとiPad向けにApp Storeで公開中（iOS 17.6以降）。Android向けにもGoogle Playでまもなく公開予定。"
     },
     {
       "q": "どの言語に対応している？",
@@ -194,7 +194,7 @@
     }
   ],
   "cta_h2": "迷ってる？みんなに投票してもらおう。",
-  "cta_p": "SenceはApp StoreとGoogle Playでまもなく公開予定。公開日には、このページからダウンロードできるよ。",
+  "cta_p": "SenceはApp Storeで公開中。Google Playでもまもなく公開予定。",
   "footer_about": "SenceはAnberTechのアプリです。",
   "footer_motto": "シンプルなアプリ。やることは明快。",
   "footer_more": "ほかのアプリ",

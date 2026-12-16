@@ -6,9 +6,9 @@
   "code": "DE",
   "name": "Deutsch",
   "title": "Sence: Unschlüssig? Wir nicht. · Umfragen: Alle stimmen ab",
-  "meta_desc": "Frag mit Spitznamen, lass die Community abstimmen und entscheide leichter. Mit Foto oder Text. Bald im App Store und bei Google Play.",
+  "meta_desc": "Frag mit Spitznamen, lass die Community abstimmen und entscheide leichter. Mit Foto oder Text. Jetzt im App Store.",
   "og_title": "Sence: Unschlüssig? Wir nicht.",
-  "og_desc": "Du kannst dich nicht entscheiden? Frag, die Community stimmt ab. Nur mit Spitznamen, Stimmen bleiben privat. Bald im App Store und bei Google Play.",
+  "og_desc": "Du kannst dich nicht entscheiden? Frag, die Community stimmt ab. Nur mit Spitznamen, Stimmen bleiben privat. Jetzt im App Store.",
   "skip": "Zum Inhalt springen",
   "nav_how": "So funktioniert’s",
   "nav_faq": "FAQ",
@@ -16,7 +16,7 @@
   "aria_theme": "Helles / dunkles Design",
   "aria_lang": "Sprache / Language",
   "aria_home": "Sence-Startseite",
-  "pill": "iPhone, iPad und Android · Bald verfügbar",
+  "pill": "iPhone, iPad und Android",
   "h1_a": "Unschlüssig?",
   "h1_b": "Wir nicht.",
   "lead": "Frag alles, wobei du dich nicht entscheiden kannst, und lass die Community mit einem Wisch abstimmen. Dies oder das, ja oder nein, wie viele Punkte? Sieh in Sekunden, was alle denken.",
@@ -186,7 +186,7 @@
     },
     {
       "q": "Auf welchen Geräten läuft Sence?",
-      "a": "Sence gibt es schon bald im App Store für iPhone und iPad (ab iOS 17.6) und bei Google Play für Android."
+      "a": "Sence gibt es im App Store für iPhone und iPad (ab iOS 17.6). Für Android kommt die App schon bald zu Google Play."
     },
     {
       "q": "Welche Sprachen werden unterstützt?",
@@ -194,7 +194,7 @@
     }
   ],
   "cta_h2": "Du kannst dich nicht entscheiden? Lass die Community abstimmen.",
-  "cta_p": "Sence gibt es schon bald im App Store und bei Google Play. Sobald die App erscheint, kannst du sie über diese Seite herunterladen.",
+  "cta_p": "Sence gibt es jetzt im App Store. Bald kommt die App auch zu Google Play.",
   "footer_about": "Sence ist eine App von AnberTech.",
   "footer_motto": "Einfache Apps. Klare Aufgaben.",
   "footer_more": "Weitere Apps von uns",

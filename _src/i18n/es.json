@@ -6,9 +6,9 @@
   "code": "ES",
   "name": "Español",
   "title": "Sence: ¿Dudas? La gente decide · Haz una encuesta, todos votan",
-  "meta_desc": "Pregunta con tu alias y deja que la gente vote. Elige, Sí/No o Puntúa: con foto o texto. Sence, pronto en App Store y Google Play.",
+  "meta_desc": "Pregunta con tu alias y deja que la gente vote. Elige, Sí/No o Puntúa: con foto o texto. Ya en App Store.",
   "og_title": "Sence: ¿Dudas? La gente decide",
-  "og_desc": "¿No te decides? Pregunta y deja que la gente vote. Solo con tu alias, con votos privados. Próximamente en App Store y Google Play.",
+  "og_desc": "¿No te decides? Pregunta y deja que la gente vote. Solo con tu alias, con votos privados. Ya en App Store.",
   "skip": "Saltar al contenido",
   "nav_how": "Cómo funciona",
   "nav_faq": "Preguntas frecuentes",
@@ -16,7 +16,7 @@
   "aria_theme": "Tema claro / oscuro",
   "aria_lang": "Idioma / Language",
   "aria_home": "Inicio de Sence",
-  "pill": "iPhone, iPad y Android · Próximamente",
+  "pill": "iPhone, iPad y Android",
   "h1_a": "¿Dudas?",
   "h1_b": "La gente decide",
   "lead": "Pregunta sobre cualquier cosa que te haga dudar y deja que la gente vote con solo deslizar el dedo. ¿Esto o aquello, sí o no, cuántos puntos? Descubre qué piensa todo el mundo en segundos.",
@@ -186,7 +186,7 @@
     },
     {
       "q": "¿En qué dispositivos funciona?",
-      "a": "Sence llegará muy pronto a App Store para iPhone y iPad (iOS 17.6 o posterior) y a Google Play para Android."
+      "a": "Sence ya está en App Store para iPhone y iPad (iOS 17.6 o posterior). Muy pronto llegará a Google Play para Android."
     },
     {
       "q": "¿Qué idiomas están disponibles?",
@@ -194,7 +194,7 @@
     }
   ],
   "cta_h2": "¿No te decides? Deja que la gente vote.",
-  "cta_p": "Sence llegará muy pronto a App Store y Google Play. Podrás descargarla desde esta página el día de su lanzamiento.",
+  "cta_p": "Sence ya está en App Store. Muy pronto llegará también a Google Play.",
   "footer_about": "Sence es una app de AnberTech.",
   "footer_motto": "Apps sencillas. Funciones claras.",
   "footer_more": "Más apps nuestras",

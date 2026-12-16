@@ -6,9 +6,9 @@
   "code": "EN",
   "name": "English",
   "title": "Sence: Can't Decide? We Can. · Ask it, the crowd votes",
-  "meta_desc": "On Sence you ask under a nickname and the crowd votes. This or that, yes or no, how many points? Ask with a photo or just text and see what everyone thinks in seconds. Coming soon to the App Store and Google Play.",
+  "meta_desc": "On Sence you ask under a nickname and the crowd votes. This or that, yes or no, how many points? Ask with a photo or just text and see what everyone thinks in seconds. Now on the App Store.",
   "og_title": "Sence: Can't Decide? We Can.",
-  "og_desc": "Stuck on a choice? Ask it, the crowd votes. Nickname only, votes stay private. Coming soon to the App Store and Google Play.",
+  "og_desc": "Stuck on a choice? Ask it, the crowd votes. Nickname only, votes stay private. Now on the App Store.",
   "skip": "Skip to content",
   "nav_how": "How it works",
   "nav_faq": "FAQ",
@@ -16,7 +16,7 @@
   "aria_theme": "Light / dark theme",
   "aria_lang": "Language / Dil",
   "aria_home": "Sence home",
-  "pill": "iPhone, iPad and Android · Coming soon",
+  "pill": "iPhone, iPad and Android",
   "h1_a": "Can't decide?",
   "h1_b": "We can.",
   "lead": "Ask about anything you're stuck on and let the crowd vote with a single swipe. This or that, yes or no, how many points? See what everyone thinks in seconds.",
@@ -186,7 +186,7 @@
     },
     {
       "q": "Which devices does it run on?",
-      "a": "Sence is coming very soon to the App Store for iPhone and iPad (iOS 17.6 or later) and to Google Play for Android."
+      "a": "Sence is on the App Store for iPhone and iPad (iOS 17.6 or later). It's coming very soon to Google Play for Android."
     },
     {
       "q": "Which languages are supported?",
@@ -194,7 +194,7 @@
     }
   ],
   "cta_h2": "Stuck on a choice? Let the crowd vote.",
-  "cta_p": "Sence is coming to the App Store and Google Play very soon. You'll be able to download it from this page on launch day.",
+  "cta_p": "Sence is on the App Store, ready to download. It's coming to Google Play very soon.",
   "footer_about": "Sence is an app by AnberTech.",
   "footer_motto": "Simple apps. Clear jobs.",
   "footer_more": "More of our apps",

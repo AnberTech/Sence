@@ -6,9 +6,9 @@
   "code": "NL",
   "name": "Nederlands",
   "title": "Sence: Twijfel je? Wij kiezen · Stel een vraag, iedereen stemt",
-  "meta_desc": "Stel je vraag op Sence en laat iedereen stemmen. Ja/Nee, Kies of Score, met foto of tekst. Binnenkort in de App Store en Google Play.",
+  "meta_desc": "Stel je vraag op Sence en laat iedereen stemmen. Ja/Nee, Kies of Score, met foto of tekst. Nu in de App Store.",
   "og_title": "Sence: Twijfel je? Wij kiezen",
-  "og_desc": "Kun je niet kiezen? Stel je vraag, iedereen stemt. Alleen een bijnaam, stemmen blijven privé. Binnenkort in de App Store en Google Play.",
+  "og_desc": "Kun je niet kiezen? Stel je vraag, iedereen stemt. Alleen een bijnaam, stemmen blijven privé. Nu in de App Store.",
   "skip": "Ga naar de inhoud",
   "nav_how": "Zo werkt het",
   "nav_faq": "Veelgestelde vragen",
@@ -16,7 +16,7 @@
   "aria_theme": "Licht / donker thema",
   "aria_lang": "Taal / Language",
   "aria_home": "Sence startpagina",
-  "pill": "iPhone, iPad en Android · Binnenkort",
+  "pill": "iPhone, iPad en Android",
   "h1_a": "Twijfel je?",
   "h1_b": "Wij kiezen",
   "lead": "Stel je vraag over alles waar je over twijfelt en laat iedereen met één veeg stemmen. Dit of dat, ja of nee, hoeveel punten? Ontdek binnen een paar seconden wat iedereen vindt.",
@@ -186,7 +186,7 @@
     },
     {
       "q": "Op welke apparaten werkt het?",
-      "a": "Sence verschijnt binnenkort in de App Store voor iPhone en iPad (iOS 17.6 of nieuwer) en op Google Play voor Android."
+      "a": "Sence staat in de App Store voor iPhone en iPad (iOS 17.6 of nieuwer). Binnenkort verschijnt de app ook op Google Play voor Android."
     },
     {
       "q": "Welke talen worden ondersteund?",
@@ -194,7 +194,7 @@
     }
   ],
   "cta_h2": "Kun je niet kiezen? Laat iedereen stemmen.",
-  "cta_p": "Sence verschijnt binnenkort in de App Store en op Google Play. Vanaf de dag van de lancering kun je de app via deze pagina downloaden.",
+  "cta_p": "Sence staat nu in de App Store. Binnenkort ook op Google Play.",
   "footer_about": "Sence is een app van AnberTech.",
   "footer_motto": "Eenvoudige apps. Duidelijke functies.",
   "footer_more": "Meer apps van ons",

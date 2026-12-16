@@ -6,9 +6,9 @@
   "code": "TR",
   "name": "Türkçe",
   "title": "Sence: Sen Sor, Karar Bizde · Kararsız kalınca herkes oylasın",
-  "meta_desc": "Sence'de takma adınla soru sor, topluluk oylasın. A mı B mi, evet mi hayır mı, kaç puan? Fotoğraflı ya da yazılı sor, kalabalığın ne dediğini saniyeler içinde gör. Yakında App Store ve Google Play'de.",
+  "meta_desc": "Sence'de takma adınla soru sor, topluluk oylasın. A mı B mi, evet mi hayır mı, kaç puan? Fotoğraflı ya da yazılı sor, kalabalığın ne dediğini saniyeler içinde gör. Şimdi App Store'da.",
   "og_title": "Sence: Sen Sor, Karar Bizde",
-  "og_desc": "Kararsız mısın? Sor, herkes oylasın. Takma adla, oylar gizli. Yakında App Store ve Google Play'de.",
+  "og_desc": "Kararsız mısın? Sor, herkes oylasın. Takma adla, oylar gizli. Şimdi App Store'da.",
   "skip": "İçeriğe geç",
   "nav_how": "Nasıl çalışır",
   "nav_faq": "SSS",
@@ -16,7 +16,7 @@
   "aria_theme": "Açık / koyu tema",
   "aria_lang": "Dil / Language",
   "aria_home": "Sence ana sayfa",
-  "pill": "iPhone, iPad ve Android · Çok yakında",
+  "pill": "iPhone, iPad ve Android",
   "h1_a": "Sen sor,",
   "h1_b": "karar bizde.",
   "lead": "Kararsız kaldığın her şeyi sor, topluluk tek hareketle “bence” desin. A mı B mi, evet mi hayır mı, kaç puan? Kalabalığın ne dediğini saniyeler içinde gör.",
@@ -186,7 +186,7 @@
     },
     {
       "q": "Hangi cihazlarda çalışır?",
-      "a": "Sence çok yakında iPhone ve iPad için App Store'da (iOS 17.6 ve üstü), Android için Google Play'de olacak."
+      "a": "Sence iPhone ve iPad için App Store'da (iOS 17.6 ve üstü). Android için de çok yakında Google Play'de olacak."
     },
     {
       "q": "Hangi dillerde kullanabilirim?",
@@ -194,7 +194,7 @@
     }
   ],
   "cta_h2": "Kararsız mısın? Herkes oylasın.",
-  "cta_p": "Sence çok yakında App Store'da ve Google Play'de. Çıktığı gün bu sayfadan indirebileceksin.",
+  "cta_p": "Sence App Store'da, hemen indirebilirsin. Google Play'e de çok yakında geliyor.",
   "footer_about": "Sence, AnberTech'in uygulamasıdır.",
   "footer_motto": "Sade uygulamalar. Net işler.",
   "footer_more": "Diğer uygulamalarımız",

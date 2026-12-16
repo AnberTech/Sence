@@ -6,9 +6,9 @@
   "code": "IT",
   "name": "Italiano",
   "title": "Sence: Dubbi? Decidiamo noi · Sondaggi: chiedi, tutti votano",
-  "meta_desc": "Su Sence chiedi con un nickname e la folla vota. A o B, sì o no, da 0 a 10? Con foto o testo, vedi cosa pensano. Presto su App Store e Google Play.",
+  "meta_desc": "Su Sence chiedi con un nickname e la folla vota. A o B, sì o no, da 0 a 10? Con foto o testo, vedi cosa pensano. Ora su App Store.",
   "og_title": "Sence: Dubbi? Decidiamo noi",
-  "og_desc": "Non sai decidere? Chiedi e la folla vota. Solo nickname, voti privati. Presto su App Store e Google Play.",
+  "og_desc": "Non sai decidere? Chiedi e la folla vota. Solo nickname, voti privati. Ora su App Store.",
   "skip": "Salta al contenuto",
   "nav_how": "Come funziona",
   "nav_faq": "FAQ",
@@ -16,7 +16,7 @@
   "aria_theme": "Tema chiaro / scuro",
   "aria_lang": "Lingua / Language",
   "aria_home": "Home di Sence",
-  "pill": "iPhone, iPad e Android · In arrivo",
+  "pill": "iPhone, iPad e Android",
   "h1_a": "Dubbi?",
   "h1_b": "Decidiamo noi",
   "lead": "Chiedi qualsiasi cosa su cui non ti decidi e fai votare la folla con un solo scorrimento. Questo o quello, sì o no, quanti punti? Vedi cosa pensano tutti in pochi secondi.",
@@ -186,7 +186,7 @@
     },
     {
       "q": "Su quali dispositivi funziona?",
-      "a": "Sence arriva prestissimo sull'App Store per iPhone e iPad (iOS 17.6 o versioni successive) e su Google Play per Android."
+      "a": "Sence è disponibile sull'App Store per iPhone e iPad (iOS 17.6 o versioni successive). Prestissimo arriva anche su Google Play per Android."
     },
     {
       "q": "Quali lingue sono supportate?",
@@ -194,7 +194,7 @@
     }
   ],
   "cta_h2": "Non sai scegliere? Lascia votare la folla.",
-  "cta_p": "Sence arriva prestissimo su App Store e Google Play. Il giorno del lancio la scarichi da questa pagina.",
+  "cta_p": "Sence è su App Store, pronta da scaricare. Prestissimo arriva anche su Google Play.",
   "footer_about": "Sence è un'app di AnberTech.",
   "footer_motto": "App semplici. Lavori chiari.",
   "footer_more": "Altre nostre app",

@@ -6,9 +6,9 @@
   "code": "ID",
   "name": "Bahasa Indonesia",
   "title": "Sence: Bingung? Kami pilihkan · Buat polling, semua ikut vote",
-  "meta_desc": "Tanya pakai nama panggilan, biarkan semua memberi suara. Pilih, Ya/Tidak, atau Nilai lewat foto atau teks. Segera di App Store dan Google Play.",
+  "meta_desc": "Tanya pakai nama panggilan, biarkan semua memberi suara. Pilih, Ya/Tidak, atau Nilai lewat foto atau teks. Sudah ada di App Store.",
   "og_title": "Sence: Bingung? Kami pilihkan",
-  "og_desc": "Bingung memilih? Tanya, biarkan semua memberi suara. Pakai nama panggilan, pilihanmu rahasia. Segera di App Store dan Google Play.",
+  "og_desc": "Bingung memilih? Tanya, biarkan semua memberi suara. Pakai nama panggilan, pilihanmu rahasia. Sudah ada di App Store.",
   "skip": "Langsung ke konten",
   "nav_how": "Cara kerja",
   "nav_faq": "FAQ",
@@ -16,7 +16,7 @@
   "aria_theme": "Tema terang / gelap",
   "aria_lang": "Bahasa / Dil",
   "aria_home": "Beranda Sence",
-  "pill": "iPhone, iPad dan Android · Segera hadir",
+  "pill": "iPhone, iPad dan Android",
   "h1_a": "Bingung?",
   "h1_b": "Kami pilihkan",
   "lead": "Tanyakan apa pun yang bikin kamu bingung dan biarkan semua memberi suara dengan sekali geser. Ini atau itu, ya atau tidak, berapa nilainya? Lihat pendapat semua orang dalam hitungan detik.",
@@ -186,7 +186,7 @@
     },
     {
       "q": "Bisa digunakan di perangkat apa saja?",
-      "a": "Sence segera hadir di App Store untuk iPhone dan iPad (iOS 17.6 atau lebih baru) dan di Google Play untuk Android."
+      "a": "Sence sudah ada di App Store untuk iPhone dan iPad (iOS 17.6 atau lebih baru). Segera hadir juga di Google Play untuk Android."
     },
     {
       "q": "Bahasa apa saja yang tersedia?",
@@ -194,7 +194,7 @@
     }
   ],
   "cta_h2": "Bingung memilih? Biar semua memberi suara.",
-  "cta_p": "Sence segera hadir di App Store dan Google Play. Kamu bisa mengunduhnya dari halaman ini pada hari peluncuran.",
+  "cta_p": "Sence sudah ada di App Store. Segera hadir juga di Google Play.",
   "footer_about": "Sence adalah aplikasi dari AnberTech.",
   "footer_motto": "Aplikasi sederhana. Fungsi yang jelas.",
   "footer_more": "Aplikasi kami lainnya",

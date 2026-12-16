@@ -6,9 +6,9 @@
   "code": "PT",
   "name": "Português (Brasil)",
   "title": "Sence: A gente decide por você · Faça enquetes, todo mundo vota",
-  "meta_desc": "No Sence, pergunte com um apelido e deixe a galera votar. Enquetes com foto ou texto: Sim/Não, Escolha ou Nota. Em breve na App Store e no Google Play.",
+  "meta_desc": "No Sence, pergunte com um apelido e deixe a galera votar. Enquetes com foto ou texto: Sim/Não, Escolha ou Nota. Já na App Store.",
   "og_title": "Sence: A gente decide por você",
-  "og_desc": "Em dúvida? Pergunte e deixe a galera votar. Só com apelido, votos privados. Em breve na App Store e no Google Play.",
+  "og_desc": "Em dúvida? Pergunte e deixe a galera votar. Só com apelido, votos privados. Já na App Store.",
   "skip": "Pular para o conteúdo",
   "nav_how": "Como funciona",
   "nav_faq": "Perguntas frequentes",
@@ -16,7 +16,7 @@
   "aria_theme": "Tema claro / escuro",
   "aria_lang": "Idioma / Language",
   "aria_home": "Página inicial do Sence",
-  "pill": "iPhone, iPad e Android · Em breve",
+  "pill": "iPhone, iPad e Android",
   "h1_a": "A gente",
   "h1_b": "decide por você",
   "lead": "Pergunte sobre qualquer coisa que deixe você em dúvida e deixe a galera votar com um deslize. Isso ou aquilo, sim ou não, qual nota? Veja o que todo mundo acha em segundos.",
@@ -186,7 +186,7 @@
     },
     {
       "q": "Em quais dispositivos funciona?",
-      "a": "O Sence chega em breve à App Store para iPhone e iPad (iOS 17.6 ou posterior) e ao Google Play para Android."
+      "a": "O Sence já está na App Store para iPhone e iPad (iOS 17.6 ou posterior). Em breve, também no Google Play para Android."
     },
     {
       "q": "Quais idiomas estão disponíveis?",
@@ -194,7 +194,7 @@
     }
   ],
   "cta_h2": "Em dúvida? Deixe a galera votar.",
-  "cta_p": "O Sence chega em breve à App Store e ao Google Play. No dia do lançamento, você vai poder baixar o app por esta página.",
+  "cta_p": "O Sence já está na App Store. Em breve, também no Google Play.",
   "footer_about": "Sence é um app da AnberTech.",
   "footer_motto": "Apps simples. Funções claras.",
   "footer_more": "Mais apps nossos",

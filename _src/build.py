@@ -21,8 +21,8 @@ _SIRA = ('tr', 'en', 'de', 'fr', 'it', 'nl', 'pl', 'es', 'pt', 'ru', 'ar', 'ja',
 LANGS = tuple(l for l in _SIRA if os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'i18n', f'{l}.json')))
 PATH = {l: ('' if l == 'tr' else f'{l}/') for l in LANGS}
 LEGAL_LANGS = ('tr', 'en')                 # hukuki metinler yalnız TR/EN; diğer diller İngilizcesine bağlanır
-APP_STORE = None                          # yayına çıkınca: 'https://apps.apple.com/app/id…' (rozetler kendiliğinden bağlanır)
-APP_ID = None                             # yayına çıkınca: '67…' (Safari akıllı uygulama şeridi)
+APP_STORE = 'https://apps.apple.com/app/id6834803151'                          # yayına çıkınca: 'https://apps.apple.com/app/id…' (rozetler kendiliğinden bağlanır)
+APP_ID = '6834803151'                             # yayına çıkınca: '67…' (Safari akıllı uygulama şeridi)
 PLAY = None                               # yayına çıkınca: 'https://play.google.com/store/apps/details?id=…'
 VER = '5'                                 # css/js önbellek sürümü; stil ya da betik değişince artır
 TODAY = datetime.date.today().isoformat()

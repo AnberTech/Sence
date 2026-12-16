@@ -6,9 +6,9 @@
   "code": "FR",
   "name": "Français",
   "title": "Sence: Tu hésites ? On décide · Sondages : tout le monde vote",
-  "meta_desc": "Sur Sence, pose ta question sous pseudo : oui/non, choix ou note, en photo ou texte. Votes en quelques secondes. Bientôt sur l'App Store et Google Play.",
+  "meta_desc": "Sur Sence, pose ta question sous pseudo : oui/non, choix ou note, en photo ou texte. Votes en quelques secondes. Disponible sur l'App Store.",
   "og_title": "Sence: Tu hésites ? On décide",
-  "og_desc": "Tu hésites ? Pose ta question, la communauté vote. Sous pseudo, votes privés. Bientôt sur l'App Store et Google Play.",
+  "og_desc": "Tu hésites ? Pose ta question, la communauté vote. Sous pseudo, votes privés. Disponible sur l'App Store.",
   "skip": "Aller au contenu",
   "nav_how": "Comment ça marche",
   "nav_faq": "FAQ",
@@ -16,7 +16,7 @@
   "aria_theme": "Thème clair / sombre",
   "aria_lang": "Langue / Language",
   "aria_home": "Accueil Sence",
-  "pill": "iPhone, iPad et Android · Bientôt disponible",
+  "pill": "iPhone, iPad et Android",
   "h1_a": "Tu hésites ?",
   "h1_b": "On décide",
   "lead": "Pose ta question dès que tu hésites et laisse la communauté voter d'un seul geste. Ceci ou cela, oui ou non, quelle note ? Découvre ce que tout le monde en pense en quelques secondes.",
@@ -186,7 +186,7 @@
     },
     {
       "q": "Sur quels appareils ça fonctionne ?",
-      "a": "Sence arrive très bientôt sur l'App Store pour iPhone et iPad (iOS 17.6 ou ultérieur) et sur Google Play pour Android."
+      "a": "Sence est disponible sur l'App Store pour iPhone et iPad (iOS 17.6 ou ultérieur). L'app arrive très bientôt sur Google Play pour Android."
     },
     {
       "q": "Quelles langues sont disponibles ?",
@@ -194,7 +194,7 @@
     }
   ],
   "cta_h2": "Tu hésites ? Laisse la communauté voter.",
-  "cta_p": "Sence arrive très bientôt sur l'App Store et Google Play. Tu pourras le télécharger depuis cette page dès le jour du lancement.",
+  "cta_p": "Sence est disponible sur l'App Store. L'app arrive très bientôt sur Google Play.",
   "footer_about": "Sence est une application d'AnberTech.",
   "footer_motto": "Des apps simples. Un but clair.",
   "footer_more": "Nos autres apps",

@@ -6,9 +6,9 @@
   "code": "KO",
   "name": "한국어",
   "title": "Sence: 고민되나요? 우리가 정해줄게요 · 질문을 올리면 모두가 투표해요",
-  "meta_desc": "Sence에서 닉네임으로 질문하면 모두가 투표해 줘요. 이거 아니면 저거, 예/아니요, 몇 점? 사진이나 글로 묻고 몇 초 만에 사람들의 생각을 확인해 보세요. App Store와 Google Play 출시 예정.",
+  "meta_desc": "Sence에서 닉네임으로 질문하면 모두가 투표해 줘요. 이거 아니면 저거, 예/아니요, 몇 점? 사진이나 글로 묻고 몇 초 만에 사람들의 생각을 확인해 보세요. 지금 App Store에서 만나보세요.",
   "og_title": "Sence: 고민되나요? 우리가 정해줄게요",
-  "og_desc": "선택이 고민되나요? 질문하면 모두가 투표해요. 닉네임만으로, 투표는 비공개. App Store와 Google Play 출시 예정.",
+  "og_desc": "선택이 고민되나요? 질문하면 모두가 투표해요. 닉네임만으로, 투표는 비공개. 지금 App Store에서 만나보세요.",
   "skip": "본문으로 건너뛰기",
   "nav_how": "사용 방법",
   "nav_faq": "FAQ",
@@ -16,7 +16,7 @@
   "aria_theme": "라이트 / 다크 테마",
   "aria_lang": "언어 / Language",
   "aria_home": "Sence 홈",
-  "pill": "iPhone, iPad 및 Android · 곧 출시",
+  "pill": "iPhone, iPad 및 Android",
   "h1_a": "고민되나요?",
   "h1_b": "우리가 정해줄게요",
   "lead": "고민되는 건 뭐든 물어보세요. 스와이프 한 번으로 모두가 투표해 줘요. 이거 아니면 저거, 예/아니요, 몇 점? 몇 초 만에 사람들의 생각을 확인해 보세요.",
@@ -186,7 +186,7 @@
     },
     {
       "q": "어떤 기기에서 사용할 수 있나요?",
-      "a": "Sence는 곧 iPhone 및 iPad용 App Store(iOS 17.6 이상)와 Android용 Google Play에 출시될 예정이에요."
+      "a": "Sence는 iPhone 및 iPad용 App Store(iOS 17.6 이상)에서 다운로드할 수 있어요. Android용 Google Play에도 곧 출시될 예정이에요."
     },
     {
       "q": "어떤 언어를 지원하나요?",
@@ -194,7 +194,7 @@
     }
   ],
   "cta_h2": "선택이 고민되나요? 모두가 투표해 줄게요.",
-  "cta_p": "Sence가 곧 App Store와 Google Play에 출시돼요. 출시 당일부터 이 페이지에서 바로 다운로드할 수 있어요.",
+  "cta_p": "Sence는 지금 App Store에서 다운로드할 수 있어요. Google Play에도 곧 출시돼요.",
   "footer_about": "Sence는 AnberTech가 만든 앱이에요.",
   "footer_motto": "단순한 앱. 분명한 역할.",
   "footer_more": "다른 앱 더 보기",
