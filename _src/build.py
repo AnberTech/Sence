@@ -13,7 +13,7 @@ import re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, '_src')
-BASE = 'https://anbertech.github.io/Sence/'
+BASE = 'https://sence.anbertech.app/'   # kendi alan adı (16.12.2026); HOME = AnberTech ana sayfası
 HOME = 'https://anbertech.github.io/'
 EMAIL = 'destek.anbertech@gmail.com'
 # İlk dil kökte yayınlanır. 2026-11-26: uygulamayla aynı 16 dil; i18n/<dil>.json olanlar yayınlanır.
@@ -354,7 +354,7 @@ def page(l, rel, title, desc, body, ld, page_kind, og_title=None, og_desc=None):
 <link rel="preload" href="{p}assets/fonts/geist-regular.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="{p}assets/style.css?v={VER}">
 <script>(function(d){{try{{var s=localStorage.getItem("sence-tema");if(s==="dark"||s==="light")d.dataset.theme=s}}catch(_){{}}d.classList.add("js");var m=document.querySelector('meta[name="theme-color"]');if(m&&d.dataset.theme==="dark")m.content="#0E0F13"}})(document.documentElement)</script>
-<script data-goatcounter="https://anbertech.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>window.goatcounter={{path:function(p){{return "/Sence"+p}}}}</script><script data-goatcounter="https://anbertech.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False, separators=(",", ":"))}</script>
 </head>
 <body data-avg="{e(t["avg"])}" data-you="{e(t["you"])}">

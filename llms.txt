@@ -12,10 +12,10 @@
 
 ## Pages
 
-- [Sence (English)](https://anbertech.github.io/Sence/en/)
-- [Sence (Türkçe)](https://anbertech.github.io/Sence/)
-- [Support](https://anbertech.github.io/Sence/en/support/) · [Destek](https://anbertech.github.io/Sence/destek/)
-- [Terms of Use](https://anbertech.github.io/Sence/en/terms/) · [Privacy Policy](https://anbertech.github.io/Sence/en/privacy/) · [Delete your account](https://anbertech.github.io/Sence/en/delete-account/) · [Child safety standards](https://anbertech.github.io/Sence/en/child-safety/)
+- [Sence (English)](https://sence.anbertech.app/en/)
+- [Sence (Türkçe)](https://sence.anbertech.app/)
+- [Support](https://sence.anbertech.app/en/support/) · [Destek](https://sence.anbertech.app/destek/)
+- [Terms of Use](https://sence.anbertech.app/en/terms/) · [Privacy Policy](https://sence.anbertech.app/en/privacy/) · [Delete your account](https://sence.anbertech.app/en/delete-account/) · [Child safety standards](https://sence.anbertech.app/en/child-safety/)
 
 ## FAQ
 

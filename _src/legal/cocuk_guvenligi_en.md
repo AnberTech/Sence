@@ -50,4 +50,4 @@ Sence complies with the child safety laws that apply to it, including Turkish La
 
 Child safety point of contact: **anberTech — destek.anbertech@gmail.com**
 
-See also our [Terms of Use](https://anbertech.github.io/Sence/en/terms/) and [Privacy Policy](https://anbertech.github.io/Sence/en/privacy/).
+See also our [Terms of Use](https://sence.anbertech.app/en/terms/) and [Privacy Policy](https://sence.anbertech.app/en/privacy/).

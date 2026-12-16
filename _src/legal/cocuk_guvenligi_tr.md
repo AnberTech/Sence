@@ -50,4 +50,4 @@ Sence, 5651 sayılı Kanun ve Türk Ceza Kanunu dahil, kendisine uygulanan çocu
 
 Çocuk güvenliği iletişim noktası: **anberTech — destek.anbertech@gmail.com**
 
-Ayrıca bkz. [Kullanım Koşulları](https://anbertech.github.io/Sence/kosullar/) ve [Gizlilik Politikası](https://anbertech.github.io/Sence/gizlilik/).
+Ayrıca bkz. [Kullanım Koşulları](https://sence.anbertech.app/kosullar/) ve [Gizlilik Politikası](https://sence.anbertech.app/gizlilik/).

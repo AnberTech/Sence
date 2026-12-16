@@ -7,7 +7,7 @@ These terms govern your use of the Sence app and the web pages for shared Sence 
 ## 1. Who we are
 
 Sence is provided by **anberTech** ("we").
-Contact: **destek.anbertech@gmail.com** · Web: https://anbertech.github.io/Sence/
+Contact: **destek.anbertech@gmail.com** · Web: https://sence.anbertech.app/
 
 ## 2. Age limit: 18 and over only
 

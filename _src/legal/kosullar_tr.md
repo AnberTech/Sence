@@ -7,7 +7,7 @@ Bu koşullar Sence uygulamasını ve sence sorularının paylaşılan web sayfal
 ## 1. Biz kimiz
 
 Sence, **anberTech** tarafından sunulur ("biz").
-İletişim: **destek.anbertech@gmail.com** · Web: https://anbertech.github.io/Sence/
+İletişim: **destek.anbertech@gmail.com** · Web: https://sence.anbertech.app/
 
 ## 2. Yaş sınırı: yalnız 18 yaş ve üstü
 

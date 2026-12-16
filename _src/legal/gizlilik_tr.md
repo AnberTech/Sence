@@ -6,7 +6,7 @@ Bu metin, Sence'yi kullanırken hangi kişisel verilerini neden işlediğimizi, 
 
 ## 1. Veri sorumlusu
 
-**anberTech** · E-posta: **destek.anbertech@gmail.com** · Web: https://anbertech.github.io/Sence/
+**anberTech** · E-posta: **destek.anbertech@gmail.com** · Web: https://sence.anbertech.app/
 
 ## 2. Kısaca
 

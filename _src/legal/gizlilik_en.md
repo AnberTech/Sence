@@ -6,7 +6,7 @@ This policy explains which personal data we process when you use Sence, why, who
 
 ## 1. Data controller
 
-**anberTech** · Email: **destek.anbertech@gmail.com** · Web: https://anbertech.github.io/Sence/
+**anberTech** · Email: **destek.anbertech@gmail.com** · Web: https://sence.anbertech.app/
 
 ## 2. In short
 
