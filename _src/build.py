@@ -342,14 +342,14 @@ def page(l, rel, title, desc, body, ld, page_kind, og_title=None, og_desc=None):
 <meta property="og:title" content="{e(og_title or title)}">
 <meta property="og:description" content="{e(og_desc or desc)}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{BASE}assets/img/og-{l}.jpg">
+<meta property="og:image" content="{BASE}assets/img/og-{l}.jpg?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="{e(og_title or title)}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{e(og_title or title)}">
 <meta name="twitter:description" content="{e(og_desc or desc)}">
-<meta name="twitter:image" content="{BASE}assets/img/og-{l}.jpg">
+<meta name="twitter:image" content="{BASE}assets/img/og-{l}.jpg?v=2">
 <link rel="preload" href="{p}assets/fonts/geist-extrabold.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="{p}assets/fonts/geist-regular.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="{p}assets/style.css?v={VER}">

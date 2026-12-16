@@ -23,7 +23,7 @@ h1 span{display:block;white-space:nowrap}
 .cjk h1{letter-spacing:-.02em;line-height:1.1}
 .ar h1,.hi h1{letter-spacing:0;line-height:1.2}
 .dot{display:inline-block;width:.2em;height:.2em;margin-inline-start:.05em;border-radius:50%;background:linear-gradient(115deg,#06B6D4,#6366F1 52%,#A78BFA);box-shadow:0 .05em .22em -.03em rgba(99,102,241,.6)}
-.soon{align-self:flex-start;margin-top:34px;padding:11px 18px;border-radius:99px;background:linear-gradient(160deg,rgba(255,255,255,.8),rgba(255,255,255,.5));border:1px solid rgba(255,255,255,.9);box-shadow:inset 0 1.5px 0 #fff;font-weight:600;font-size:21px;color:#4F525A}
+body.ru{font-family:Geist,"Helvetica Neue",Arial,sans-serif}
 
 .card{position:absolute;right:92px;top:50px;width:360px;padding:9px;border-radius:32px;background:linear-gradient(160deg,rgba(255,255,255,.78),rgba(255,255,255,.45) 58%,rgba(255,255,255,.7));border:1px solid rgba(255,255,255,.85);
   box-shadow:inset 0 2px 0 #fff,inset 0 0 28px rgba(255,255,255,.4),0 30px 70px -24px rgba(40,44,110,.4);transform:rotate(3deg);z-index:2;backdrop-filter:blur(20px)}
@@ -48,7 +48,6 @@ h1 span{display:block;white-space:nowrap}
 <div class="copy">
   <div class="brand">sence<svg viewBox="283 202 458 617"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06B6D4"/><stop offset=".5" stop-color="#6366F1"/><stop offset="1" stop-color="#A78BFA"/></linearGradient></defs><g transform="translate(265.76 215.04) scale(0.81807)"><path fill="#121316" d="M212 232Q212 315 234.0 357.5Q256 400 310 425Q346 442 363.5 455.0Q381 468 387.0 482.5Q393 497 393 517Q393 549 372.0 569.0Q351 589 311 589Q223 589 212 493L34 501Q40 566 73.5 617.0Q107 668 166.5 697.0Q226 726 311 726Q397 726 454.0 698.5Q511 671 539.5 623.5Q568 576 568 517Q568 473 556.0 443.5Q544 414 517.0 391.0Q490 368 445 343Q409 323 395.0 300.5Q381 278 381 232Z"/></g><circle cx="507.09" cy="283.35" r="70.97" fill="url(#g)"/></svg></div>
   <h1 id="h1"></h1>
-  <div class="soon" id="soon"></div>
 </div>
 <div class="card"><div class="panel">
   <div class="h"><svg width="32" height="32" viewBox="0 0 1024 1024"><defs><linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FBBF24"/><stop offset=".5" stop-color="#F472B6"/><stop offset="1" stop-color="#FB7185"/></linearGradient></defs><circle cx="512" cy="512" r="490" fill="url(#a)"/><ellipse cx="342" cy="250" rx="170" ry="100" fill="#fff" fill-opacity=".45"/><ellipse cx="364" cy="538" rx="46" ry="78" fill="#121316"/><ellipse cx="660" cy="538" rx="46" ry="78" fill="#121316"/></svg><span id="nick"></span></div>
@@ -76,13 +75,12 @@ h1 span{display:block;white-space:nowrap}
   fetch("i18n/" + l + ".json").then(function (r) { return r.json(); }).then(function (t) {
     document.documentElement.lang = l; document.querySelector(".copy").dir = t.dir; document.querySelector(".card").dir = t.dir; if (t.dir === "rtl") document.body.classList.add("rtl");
     if (/^(ja|ko|zh)/.test(l)) document.body.classList.add("cjk");
-    if (l === "ar" || l === "hi") document.body.classList.add(l);
+    if (l === "ar" || l === "hi" || l === "ru") document.body.classList.add(l);
     var b = t.h1_b, dot = "";
     if (/[.。]$/.test(b)) { b = b.slice(0, -1); dot = '<i class="dot"></i>'; }
     var fs = Math.min(104, 600 * 0.96 / Math.max(units(t.h1_a), units(b) + 0.3));
     var h = document.getElementById("h1"); h.style.setProperty("--fs", fs + "px");
     h.innerHTML = "<span>" + esc(t.h1_a) + "</span><span>" + esc(b) + dot + "</span>";
-    document.getElementById("soon").textContent = t.pill;
     document.getElementById("nick").textContent = t.nick;
     document.getElementById("q").textContent = t.q_hero;
     document.getElementById("no").textContent = t.no; document.getElementById("yes").textContent = t.yes;
