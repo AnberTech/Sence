@@ -14,7 +14,7 @@ import re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, '_src')
 BASE = 'https://sence.anbertech.app/'   # kendi alan adı (16.12.2026); HOME = AnberTech ana sayfası
-HOME = 'https://anbertech.github.io/'
+HOME = 'https://anbertech.app/'
 EMAIL = 'destek.anbertech@gmail.com'
 # İlk dil kökte yayınlanır. 2026-11-26: uygulamayla aynı 16 dil; i18n/<dil>.json olanlar yayınlanır.
 _SIRA = ('tr', 'en', 'de', 'fr', 'it', 'nl', 'pl', 'es', 'pt', 'ru', 'ar', 'ja', 'ko', 'zh-Hans', 'hi', 'id')
@@ -265,7 +265,7 @@ def page_langs(page):
     return LEGAL_LANGS if page in LEGAL else LANGS
 
 
-FLAG_EXT = {'es': 'png'}                  # bayraklar ana siteyle aynı (anbertech.github.io/assets/img/flags)
+FLAG_EXT = {'es': 'png'}                  # bayraklar ana siteyle aynı (anbertech.app/assets/img/flags)
 
 
 def flag(x, p):

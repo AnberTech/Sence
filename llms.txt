@@ -30,4 +30,4 @@
 ## Contact
 
 - destek.anbertech@gmail.com
-- Developer: AnberTech (https://anbertech.github.io/)
+- Developer: AnberTech (https://anbertech.app/)
