@@ -6,6 +6,7 @@
 s/ klasörüne (paylaşılan soru sayfası) DOKUNMAZ; o elle yönetilir.
 """
 import datetime
+import subprocess
 import html
 import json
 import os
@@ -25,7 +26,6 @@ APP_STORE = 'https://apps.apple.com/app/id6834803151'                          #
 APP_ID = '6834803151'                             # yayına çıkınca: '67…' (Safari akıllı uygulama şeridi)
 PLAY = None                               # yayına çıkınca: 'https://play.google.com/store/apps/details?id=…'
 VER = '5'                                 # css/js önbellek sürümü; stil ya da betik değişince artır
-TODAY = datetime.date.today().isoformat()
 P = ['']                                  # o an üretilen sayfanın köke göre öneki (kart görselleri için)
 
 
@@ -480,7 +480,7 @@ def home(l):
         org_ld(),
         {"@type": "WebSite", "@id": BASE + "#website", "name": "Sence", "url": BASE, "inLanguage": l, "publisher": {"@id": HOME + "#org"}},
         {"@type": "MobileApplication", "@id": BASE + "#app", "name": "Sence", "alternateName": T['tr']['og_title'] if l == 'tr' else t['og_title'],
-         "url": BASE + rel, "description": t['meta_desc'], "operatingSystem": "iOS 17.6+, Android", "applicationCategory": "SocialNetworkingApplication",
+         "url": BASE + rel, "description": t['meta_desc'], "operatingSystem": "iOS 17.6+, Android" if PLAY else "iOS 17.6+", "applicationCategory": "SocialNetworkingApplication",
          "inLanguage": list(LANGS), "image": BASE + "assets/img/icon-512.png", "publisher": {"@id": HOME + "#org"},
          "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "contentRating": "18+",
          **({"downloadUrl": [x for x in (APP_STORE, PLAY) if x]} if (APP_STORE or PLAY) else {})},
@@ -604,9 +604,27 @@ def sitemap():
         for l in page_langs(kind):
             loc = BASE + slug(l, kind)
             pr = '1.0' if kind == 'home' else ('0.5' if kind == 'support' else '0.3')
-            rows.append(f'  <url><loc>{loc}</loc><lastmod>{TODAY}</lastmod><priority>{pr}</priority>{alts}\n  </url>')
+            rows.append(f'  <url><loc>{loc}</loc><lastmod>{lastmod_url(loc, BASE)}</lastmod><priority>{pr}</priority>{alts}\n  </url>')
     write('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
           'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + '\n'.join(rows) + '\n</urlset>\n')
+
+
+def lastmod(rel):
+    """Sayfanın gerçek son değişiklik tarihi (derleme tarihi değil): commit'lenmemiş değişiklik varsa bugün, yoksa son commit günü."""
+    p = os.path.join(ROOT, rel)
+    try:
+        if not subprocess.run(['git', 'status', '--porcelain', '--', p], cwd=ROOT, capture_output=True, text=True).stdout.strip():
+            d = subprocess.run(['git', 'log', '-1', '--format=%cs', '--', p], cwd=ROOT, capture_output=True, text=True).stdout.strip()
+            if d:
+                return d
+    except OSError:
+        pass
+    return datetime.date.today().isoformat()
+
+
+def lastmod_url(u, kok):
+    k = u[len(kok):]
+    return lastmod(k + 'index.html' if not k or k.endswith('/') else k)
 
 
 def llms():
