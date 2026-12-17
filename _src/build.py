@@ -383,7 +383,7 @@ def page(l, rel, title, desc, body, ld, page_kind, og_title=None, og_desc=None):
 
 
 def org_ld():
-    return {"@type": "Organization", "@id": HOME + "#org", "name": "AnberTech", "url": HOME, "email": EMAIL}
+    return {"@type": "Organization", "@id": HOME + "#org", "name": "AnberTech", "url": HOME, "email": EMAIL, "sameAs": ["https://apps.apple.com/developer/id1811127694", "https://play.google.com/store/apps/dev?id=8544528764901482268", "https://github.com/AnberTech", "https://alternativeto.net/user/anbertech/"]}
 
 
 def fit_units(text):
