@@ -186,7 +186,7 @@
     },
     {
       "q": "Op welke apparaten werkt het?",
-      "a": "Sence staat in de App Store voor iPhone en iPad (iOS 17.6 of nieuwer). Binnenkort verschijnt de app ook op Google Play voor Android."
+      "a": "Sence staat in de App Store voor iPhone en iPad (iOS 17.6 of nieuwer) en op Google Play voor Android."
     },
     {
       "q": "Welke talen worden ondersteund?",
@@ -194,7 +194,7 @@
     }
   ],
   "cta_h2": "Kun je niet kiezen? Laat iedereen stemmen.",
-  "cta_p": "Sence staat nu in de App Store. Binnenkort ook op Google Play.",
+  "cta_p": "Sence staat nu in de App Store en op Google Play.",
   "footer_about": "Sence is een app van AnberTech.",
   "footer_motto": "Eenvoudige apps. Duidelijke functies.",
   "footer_more": "Meer apps van ons",

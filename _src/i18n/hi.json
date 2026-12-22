@@ -186,7 +186,7 @@
     },
     {
       "q": "यह किन डिवाइस पर चलता है?",
-      "a": "Sence iPhone और iPad के लिए App Store पर है (iOS 17.6 या उसके बाद)। Android के लिए बहुत जल्द Google Play पर भी आ रहा है।"
+      "a": "Sence iPhone और iPad के लिए App Store पर है (iOS 17.6 या उसके बाद) और Android के लिए Google Play पर।"
     },
     {
       "q": "कौन सी भाषाओं में चलता है?",
@@ -194,7 +194,7 @@
     }
   ],
   "cta_h2": "तय नहीं हो पा रहा? भीड़ को वोट करने दो।",
-  "cta_p": "Sence अब App Store पर है। बहुत जल्द Google Play पर भी आ रहा है।",
+  "cta_p": "Sence अब App Store और Google Play पर है।",
   "footer_about": "Sence, AnberTech का ऐप है।",
   "footer_motto": "सरल ऐप। साफ़ काम।",
   "footer_more": "हमारे दूसरे ऐप",

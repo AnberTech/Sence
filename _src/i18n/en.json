@@ -186,7 +186,7 @@
     },
     {
       "q": "Which devices does it run on?",
-      "a": "Sence is on the App Store for iPhone and iPad (iOS 17.6 or later). It's coming very soon to Google Play for Android."
+      "a": "Sence is on the App Store for iPhone and iPad (iOS 17.6 or later) and on Google Play for Android."
     },
     {
       "q": "Which languages are supported?",
@@ -194,7 +194,7 @@
     }
   ],
   "cta_h2": "Stuck on a choice? Let the crowd vote.",
-  "cta_p": "Sence is on the App Store, ready to download. It's coming to Google Play very soon.",
+  "cta_p": "Sence is on the App Store and Google Play, ready to download.",
   "footer_about": "Sence is an app by AnberTech.",
   "footer_motto": "Simple apps. Clear jobs.",
   "footer_more": "More of our apps",

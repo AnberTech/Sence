@@ -36,7 +36,7 @@
   const tr = (navigator.language || "en").toLowerCase().startsWith("tr");
   const el = (tag, cls, text) => { const x = document.createElement(tag); if (cls) x.className = cls; if (text != null) x.textContent = text; return x; };
   if (/^[A-Za-z0-9]{10,40}$/.test(id)) {
-    // Uygulama iPhone/iPad ve Android'de var (2026-11-30): bilgisayarda "Uygulamada aç" yerine "Yakında" yazısı
+    // Uygulama iPhone/iPad ve Android'de var (2026-11-30): bilgisayarda "Uygulamada aç" yerine mağaza yazısı, ana sayfaya gider (22.12.2026)
     // (geçersiz adres uyarısı çıkmasın; 2026-11-25). Telefonda bağlantı zaten doğrudan uygulamayı açar (iOS
     // universal link, Android App Links); bu düğme yedek: uygulama yoksa 1,5 sn sonra ana sayfaya gider.
     const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
@@ -46,7 +46,8 @@
       ac.href = "sence://soru/" + id;
       ac.addEventListener("click", () => setTimeout(() => { if (!document.hidden) location.href = "../"; }, 1500));
     } else {
-      ac.textContent = tr ? "Yakında App Store'da ve Google Play'de" : "Coming soon to the App Store and Google Play";
+      ac.textContent = tr ? "App Store'da ve Google Play'de" : "On the App Store and Google Play";
+      ac.href = tr ? "../" : "../en/";
       ac.removeAttribute("data-tr"); ac.removeAttribute("data-en");
     }
     getir(API).then((q) => q || getir(API_TEST)).then((q) => {

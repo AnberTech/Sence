@@ -186,7 +186,7 @@
     },
     {
       "q": "على أي أجهزة يعمل التطبيق؟",
-      "a": "يتوفر Sence على App Store لأجهزة iPhone وiPad (نظام iOS 17.6 أو أحدث)، وسيصل قريبًا جدًا إلى Google Play لأجهزة Android."
+      "a": "يتوفر Sence على App Store لأجهزة iPhone وiPad (نظام iOS 17.6 أو أحدث)، وعلى Google Play لأجهزة Android."
     },
     {
       "q": "ما اللغات المدعومة؟",
@@ -194,7 +194,7 @@
     }
   ],
   "cta_h2": "محتار في اختيارك؟ دع الجميع يصوت.",
-  "cta_p": "Sence متوفر الآن على App Store، وقريبًا جدًا على Google Play.",
+  "cta_p": "Sence متوفر الآن على App Store وGoogle Play.",
   "footer_about": "Sence تطبيق من تطوير AnberTech.",
   "footer_motto": "تطبيقات بسيطة. مهام واضحة.",
   "footer_more": "المزيد من تطبيقاتنا",

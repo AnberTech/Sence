@@ -186,7 +186,7 @@
     },
     {
       "q": "어떤 기기에서 사용할 수 있나요?",
-      "a": "Sence는 iPhone 및 iPad용 App Store(iOS 17.6 이상)에서 다운로드할 수 있어요. Android용 Google Play에도 곧 출시될 예정이에요."
+      "a": "Sence는 iPhone 및 iPad용 App Store(iOS 17.6 이상)와 Android용 Google Play에서 다운로드할 수 있어요."
     },
     {
       "q": "어떤 언어를 지원하나요?",
@@ -194,7 +194,7 @@
     }
   ],
   "cta_h2": "선택이 고민되나요? 모두가 투표해 줄게요.",
-  "cta_p": "Sence는 지금 App Store에서 다운로드할 수 있어요. Google Play에도 곧 출시돼요.",
+  "cta_p": "Sence는 지금 App Store와 Google Play에서 다운로드할 수 있어요.",
   "footer_about": "Sence는 AnberTech가 만든 앱이에요.",
   "footer_motto": "단순한 앱. 분명한 역할.",
   "footer_more": "다른 앱 더 보기",

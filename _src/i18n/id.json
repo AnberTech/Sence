@@ -186,7 +186,7 @@
     },
     {
       "q": "Bisa digunakan di perangkat apa saja?",
-      "a": "Sence sudah ada di App Store untuk iPhone dan iPad (iOS 17.6 atau lebih baru). Segera hadir juga di Google Play untuk Android."
+      "a": "Sence sudah ada di App Store untuk iPhone dan iPad (iOS 17.6 atau lebih baru) dan di Google Play untuk Android."
     },
     {
       "q": "Bahasa apa saja yang tersedia?",
@@ -194,7 +194,7 @@
     }
   ],
   "cta_h2": "Bingung memilih? Biar semua memberi suara.",
-  "cta_p": "Sence sudah ada di App Store. Segera hadir juga di Google Play.",
+  "cta_p": "Sence sudah ada di App Store dan Google Play.",
   "footer_about": "Sence adalah aplikasi dari AnberTech.",
   "footer_motto": "Aplikasi sederhana. Fungsi yang jelas.",
   "footer_more": "Aplikasi kami lainnya",

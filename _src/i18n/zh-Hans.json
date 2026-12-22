@@ -186,7 +186,7 @@
     },
     {
       "q": "支持哪些设备？",
-      "a": "Sence 已上架 App Store，支持 iPhone 和 iPad（iOS 17.6 及以上版本）。支持 Android 的 Google Play 版也即将上线。"
+      "a": "Sence 已上架 App Store，支持 iPhone 和 iPad（iOS 17.6 及以上版本），Android 版已上架 Google Play。"
     },
     {
       "q": "支持哪些语言？",
@@ -194,7 +194,7 @@
     }
   ],
   "cta_h2": "纠结怎么选？让大家投票。",
-  "cta_p": "Sence 已上架 App Store，现在就能下载。Google Play 版也即将上线。",
+  "cta_p": "Sence 已上架 App Store 和 Google Play，现在就能下载。",
   "footer_about": "Sence 是 AnberTech 旗下的应用。",
   "footer_motto": "应用简单。目标明确。",
   "footer_more": "我们的更多应用",

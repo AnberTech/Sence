@@ -186,7 +186,7 @@
     },
     {
       "q": "Hangi cihazlarda çalışır?",
-      "a": "Sence iPhone ve iPad için App Store'da (iOS 17.6 ve üstü). Android için de çok yakında Google Play'de olacak."
+      "a": "Sence iPhone ve iPad için App Store'da (iOS 17.6 ve üstü), Android için Google Play'de."
     },
     {
       "q": "Hangi dillerde kullanabilirim?",
@@ -194,7 +194,7 @@
     }
   ],
   "cta_h2": "Kararsız mısın? Herkes oylasın.",
-  "cta_p": "Sence App Store'da, hemen indirebilirsin. Google Play'e de çok yakında geliyor.",
+  "cta_p": "Sence App Store'da ve Google Play'de, hemen indirebilirsin.",
   "footer_about": "Sence, AnberTech'in uygulamasıdır.",
   "footer_motto": "Sade uygulamalar. Net işler.",
   "footer_more": "Diğer uygulamalarımız",

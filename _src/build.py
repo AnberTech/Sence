@@ -24,7 +24,7 @@ PATH = {l: ('' if l == 'tr' else f'{l}/') for l in LANGS}
 LEGAL_LANGS = ('tr', 'en')                 # hukuki metinler yalnız TR/EN; diğer diller İngilizcesine bağlanır
 APP_STORE = 'https://apps.apple.com/app/id6834803151'                          # yayına çıkınca: 'https://apps.apple.com/app/id…' (rozetler kendiliğinden bağlanır)
 APP_ID = '6834803151'                             # yayına çıkınca: '67…' (Safari akıllı uygulama şeridi)
-PLAY = None                               # yayına çıkınca: 'https://play.google.com/store/apps/details?id=…'
+PLAY = 'https://play.google.com/store/apps/details?id=com.anbertech.sence'   # 22.12.2026'da yayında
 VER = '5'                                 # css/js önbellek sürümü; stil ya da betik değişince artır
 P = ['']                                  # o an üretilen sayfanın köke göre öneki (kart görselleri için)
 
@@ -632,7 +632,7 @@ def llms():
     faq = '\n'.join(f'- {x["q"]} {x["a"]}' for x in en['faq'])
     txt = f'''# Sence
 
-> Sence ("what do you think?" in Turkish) is a mobile app by AnberTech for decisions you can't make alone: you ask a question under a nickname and the community votes. Store name: "Sence: Can't Decide? We Can." (Turkish: "{tr["og_title"]}"). Status: coming soon to the App Store for iPhone and iPad (iOS 17.6+) and to Google Play for Android. Languages: Turkish, English, German, French, Italian, Dutch, Polish, Spanish, Portuguese, Russian, Arabic, Japanese, Korean, Chinese, Hindi, Indonesian. Free. Adults only (18+).
+> Sence ("what do you think?" in Turkish) is a mobile app by AnberTech for decisions you can't make alone: you ask a question under a nickname and the community votes. Store name: "Sence: Can't Decide? We Can." (Turkish: "{tr["og_title"]}"). Status: available on the App Store for iPhone and iPad (iOS 17.6+, {APP_STORE}) and on Google Play for Android ({PLAY}). Languages: Turkish, English, German, French, Italian, Dutch, Polish, Spanish, Portuguese, Russian, Arabic, Japanese, Korean, Chinese, Hindi, Indonesian. Free. Adults only (18+).
 
 ## What it does
 

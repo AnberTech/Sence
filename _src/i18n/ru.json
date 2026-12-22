@@ -186,7 +186,7 @@
     },
     {
       "q": "На каких устройствах он работает?",
-      "a": "Sence уже в App Store для iPhone и iPad (iOS 17.6 и новее). Совсем скоро появится и в Google Play для Android."
+      "a": "Sence уже в App Store для iPhone и iPad (iOS 17.6 и новее) и в Google Play для Android."
     },
     {
       "q": "Какие языки поддерживаются?",
@@ -194,7 +194,7 @@
     }
   ],
   "cta_h2": "Не можешь выбрать? Пусть толпа проголосует.",
-  "cta_p": "Sence уже в App Store. Совсем скоро появится и в Google Play.",
+  "cta_p": "Sence уже в App Store и Google Play.",
   "footer_about": "Sence — приложение AnberTech.",
   "footer_motto": "Простые приложения. Понятные задачи.",
   "footer_more": "Другие наши приложения",

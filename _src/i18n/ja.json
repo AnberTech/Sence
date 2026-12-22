@@ -186,7 +186,7 @@
     },
     {
       "q": "どの端末で使える？",
-      "a": "Senceは、iPhoneとiPad向けにApp Storeで公開中（iOS 17.6以降）。Android向けにもGoogle Playでまもなく公開予定。"
+      "a": "Senceは、iPhoneとiPad向けにApp Store（iOS 17.6以降）、Android向けにGoogle Playで公開中。"
     },
     {
       "q": "どの言語に対応している？",
@@ -194,7 +194,7 @@
     }
   ],
   "cta_h2": "迷ってる？みんなに投票してもらおう。",
-  "cta_p": "SenceはApp Storeで公開中。Google Playでもまもなく公開予定。",
+  "cta_p": "SenceはApp StoreとGoogle Playで公開中。",
   "footer_about": "SenceはAnberTechのアプリです。",
   "footer_motto": "シンプルなアプリ。やることは明快。",
   "footer_more": "ほかのアプリ",
